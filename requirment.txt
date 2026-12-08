@@ -1,0 +1,67 @@
+# AI Invoice Intelligence - Requirements
+
+# FastAPI and API Server
+fastapi
+# Used to build REST APIs and handle HTTP requests.
+
+uvicorn[standard]
+# Runs the FastAPI application.
+
+python-multipart
+# Handles PDF and file uploads through multipart/form-data.
+
+# Data Validation and Configuration
+pydantic
+# Validates structured data extracted from invoices.
+
+pydantic-settings
+# Manages environment variables and application configuration.
+
+# Database
+sqlalchemy[asyncio]
+# ORM for database operations.
+
+asyncpg
+# Asynchronous PostgreSQL database driver.
+
+alembic
+# Manages database migrations.
+
+pgvector
+# Enables vector storage and similarity search in PostgreSQL.
+
+# PDF Processing and OCR
+pymupdf
+# Extracts text and metadata from PDF invoices.
+
+pillow
+# Processes images before OCR.
+
+pytesseract
+# Python wrapper for Tesseract OCR.
+
+# AI Integration
+openai
+# Integrates OpenAI models for invoice extraction and analysis.
+
+# Background Processing
+redis
+# Provides caching and communication with background workers.
+
+celery
+# Processes invoices asynchronously in the background.
+
+# HTTP Requests
+httpx
+# Makes asynchronous HTTP requests to external APIs.
+
+# Testing
+pytest
+# Runs automated tests.
+
+pytest-asyncio
+# Supports asynchronous test cases.
+
+# Code Quality
+ruff
+# Checks code quality and formats Python code.
